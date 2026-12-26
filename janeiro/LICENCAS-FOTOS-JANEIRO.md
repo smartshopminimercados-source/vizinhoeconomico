@@ -14,3 +14,12 @@ Versões tipográficas de reserva em cada pasta (slide-01.png ou slide-01-tipogr
 |---|---|---|---|
 | 09/01 Vizinho novo | Caixa de papelão diante de uma porta | Oxana Melis | https://unsplash.com/photos/MuocECxCLlY |
 | 14/01 Sinais de vazamento (capa) | Torneira com uma gota de água pendurada | João Paulo Carnevalli de Oliveira | https://unsplash.com/photos/9CpziA2Z-Ks |
+
+## 16 a 31/01 (Unsplash License)
+| Post | Foto | Autor | Link |
+|---|---|---|---|
+| 17/01 Planeje a semana (capa) | Caderno com lista e caneta ao lado de xícara de chá (anotações em inglês, pequenas) | My Profit Tutor | https://unsplash.com/photos/8CL8KDg8oAs |
+| 22/01 Sextou | Prédio de concreto marrom sob céu azul | Heron Rossato | https://unsplash.com/photos/c83gckDihqM |
+| 23/01 Mudança (capa) | Sala cheia de caixas e plantas | Dina Badamshina | https://unsplash.com/photos/j7vbBmTHmjY |
+| 25/01 Parabéns, São Paulo | Vista aérea de prédios em São Paulo (local confirmado na página da foto) | Lucas Marcomini | https://unsplash.com/photos/9VGOu_EgQkA |
+| 30/01 Balanço do mês (capa) | Calculadora e caneta sobre papel | Aaron Lefler | https://unsplash.com/photos/Vs6ip7fsld8 |
